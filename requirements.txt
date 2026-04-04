@@ -1,0 +1,14 @@
+langchain
+langchain-community
+chromadb
+langchain_ollama
+langchain-openai
+pypdf
+pymupdf4llm
+presidio-analyzer
+presidio-anonymizer
+spacy
+guardrails-ai>=0.5.0
+streamlit
+python-dotenv
+requests
